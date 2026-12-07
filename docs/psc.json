@@ -3415,5 +3415,34 @@
       "mail_subj" : "PSC #242 2026-11-09",
       "num" : "242",
       "scribe" : "Paul Evans"
+   },
+   {
+      "attendees" : [
+         "Graham Knop",
+         "Leon Timmermans"
+      ],
+      "blog" : "https://blogs.perl.org/users/psc/2026/12/this-week-in-psc-243-2026-11-30.html",
+      "blog_title" : "This week in PSC (243) | 2026-11-30",
+      "date_meet" : "2026-11-30",
+      "date_pub" : "2026-12-07",
+      "mail_msgid" : "20261207203127.19141840@vel.leo",
+      "mail_subj" : "PSC #243 2026-11-30",
+      "num" : "243",
+      "scribe" : "Graham Knop"
+   },
+   {
+      "attendees" : [
+         "Graham Knop",
+         "Paul Evans",
+         "Leon Timmermans"
+      ],
+      "blog" : "https://blogs.perl.org/users/psc/2026/12/this-week-in-psc-244-2026-12-07.html",
+      "blog_title" : "This week in PSC (244) | 2026-12-07",
+      "date_meet" : "2026-12-07",
+      "date_pub" : "2026-12-07",
+      "mail_msgid" : "20261207203706.62a34d1c@vel.leo",
+      "mail_subj" : "PSC #244 2026-12-07",
+      "num" : "244",
+      "scribe" : "Paul Evans"
    }
 ]
