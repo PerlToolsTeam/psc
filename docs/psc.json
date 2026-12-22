@@ -3459,5 +3459,19 @@
       "mail_subj" : "PSC #245 2026-12-14",
       "num" : "245",
       "scribe" : "Paul Evans"
+   },
+   {
+      "attendees" : [
+         "Graham Knop",
+         "Paul Evans",
+      ],
+      "blog" : "https://blogs.perl.org/users/psc/2026/12/this-week-in-psc-246-2026-12-21.html",
+      "blog_title" : "This week in PSC (246) | 2026-12-21",
+      "date_meet" : "2026-12-21",
+      "date_pub" : "2026-12-21",
+      "mail_msgid" : "CAM=m89GgLyFbJ1kuuOrdD=nGWJPmZZFkN3jN+26kDTvjZiXwFw@mail.gmail.com",
+      "mail_subj" : "PSC #246 2026-12-21",
+      "num" : "246",
+      "scribe" : "Graham Knop"
    }
 ]
